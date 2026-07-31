@@ -1,0 +1,28 @@
+{
+  "areas": [
+    {
+      "name": "Rendering engine",
+      "status": "open"
+    },
+    {
+      "name": "Documentation",
+      "status": "open"
+    },
+    {
+      "name": "Accessibility",
+      "status": "open"
+    },
+    {
+      "name": "Legacy Flash exporter",
+      "status": "frozen"
+    },
+    {
+      "name": "Data adapters",
+      "status": "open"
+    },
+    {
+      "name": "Localization",
+      "status": "open"
+    }
+  ]
+}
